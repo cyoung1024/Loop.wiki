@@ -1,7 +1,7 @@
 # Loop not getting Spike data ? Try some of these fixes.
 >
 > Note that you will not get Spike readings as expected when using a simulator pump in Loop. In order for Loop to pull Spike data in the expected manner, a physical pump needs to be paired with the Loop app.
-> If you have Spike paired with Health at the moment in order to get some data into Spike, remember to ***diable Health capabilities in Spike*** when connecting your pump to Loop for the first time.
+> If you're still waiting for your RileyLink to arrive and have Spike paired with Health at the moment in order to get some data into Spike, remember to ***diable Health capabilities in Spike*** when connecting your pump to Loop for the first time.
 >
 ### Make sure that Spike is active in the background
 The app must be open and active in order to get readings, and thus to send them to Loop as well. If you're having connectivity issues *within Spike*, try :
@@ -40,3 +40,5 @@ For Libre users, click "on demand" in Spike to get a new reading while Loop is a
 You can try a soft reset of the phone, or even delete Loop completely off of the phone and load it back on. Before you do that though, double check that your Loop app is displaying the correct version of Loop : it should be the original Loop version name plus `-spike` on the end. With all these new releases coming out, it's not unheard of that people mix up the folders or projects in Xcode and accidentally deploy the wrong version.
 
 Also, if you'd been previously using a different source - such as Dexcom Share - when you load a new version, Loop keeps all your old settings. This includes whichever CGM source you were using. You'll have to delete that CGM source in order to get Spike to show up as a CGM option.
+
+If you're still stuck, remember to [check the LoopDocs](https://loopkit.github.io/loopdocs/troubleshooting/overview/) for any other non-Spike-specific troubleshooting steps as well.
