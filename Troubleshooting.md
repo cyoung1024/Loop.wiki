@@ -6,13 +6,13 @@
 ### Make sure that Spike is active in the background
 The app must be open and active in order to get readings, and thus to send them to Loop as well. If you're having connectivity issues *within Spike*, try :
 
-* Changing the suspension prevention settings of Spike. In `settings > advanced > user defined`, you'll be able to select your mode. Read the instructions in that panel to determine which setting you should start with, as this changes per CGM.
+* **Changing the suspension prevention settings of Spike**. In `settings > advanced > user defined`, you'll be able to select your mode. Read the instructions in that panel to determine which setting you should start with, as this changes per CGM.
 
-* iCloud settings. When the phone is plugged in, on WiFi, and the screen is off, this is when iCloud backs up your phone. This setting is turned on by default. This will sometimes disrupt Spike getting readings. The solution can either be to not plug your phone in overnight, or to disable this setting by clicking on your account from within the phone's settings, scroll to the bottom to select the phone you're using, and clicking on the iCloud settings.
+* **iCloud settings**. When the phone is plugged in, on WiFi, and the screen is off, this is when iCloud backs up your phone. This setting is turned on by default. This will sometimes disrupt Spike getting readings. The solution can either be to not plug your phone in overnight, or to disable this setting by clicking on your account from within the phone's settings, scroll to the bottom to select the phone you're using, and clicking on the iCloud settings.
 
-* Screen time. You may have a setting enabled in this menu that is forcing Spike to quit, be it during the night or the day. This menu can be found under "screen time" (I think it's called that, my phone isn't in English, sorry... it's the option underneath "Do not disturb", the purple icon with the hourglass).
+* **Screen time**. You may have a setting enabled in this menu that is forcing Spike to quit, be it during the night or the day. This menu can be found under "screen time" (I think it's called that, my phone isn't in English, sorry... it's the option underneath "Do not disturb", the purple icon with the hourglass).
 
-* Background syncing. Under `general > background sync`, you can make sure that Spike is enabled. Again, this may be labeled differently on a phone in English... It's the 8th option on the screen.
+* **Background syncing**. Under `general > background sync`, you can make sure that Spike is enabled. Again, this may be labeled differently on a phone in English... It's the 8th option on the screen.
 
 ### Spike is updating, but Loop isn't
 More often than not, the issue lies in Apple Health. Your settings *must* be :
@@ -25,11 +25,11 @@ See the [LoopDocs section on Health permissions](https://loopkit.github.io/loopd
 
 If your Health settings are correct, try :
 
-* Enable the HTTP internal server in Spike. This can be found in `settings > integration`.
+* **Enable the HTTP internal server in Spike**. This can be found in `settings > integration`.
 
-* Delete Spike as your CGM source in Loop, then when reselecting Spike, delete the credentials and enter new ones. Changing this up could knock things back into place.
+* **Delete Spike as your CGM source in Loop**, then when reselecting Spike, delete the credentials and enter new ones. Changing this up could knock things back into place.
 
-* A simple restart. Close both Spike and Loop from the app switcher, turn the phone off and back on again, then reopen Spike and Loop in that order.
+* **A simple restart**. Close both Spike and Loop from the app switcher, turn the phone off and back on again, then reopen Spike and Loop in that order.
 
 ### Delayed CGM data, but green loop
 The way the Spike client works is that if a reading is from less than 30 seconds ago when Loop updates, it will not take this reading into account. So, for example, if Spike updates when Loop says it's at 4 minutes, the reading sometimes may not be taken into account. You can get yourself in a spot where Loop will then continually act upon 9 minute old data.
