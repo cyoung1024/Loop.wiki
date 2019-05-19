@@ -12,7 +12,7 @@ The app must be open and active in order to get readings, and thus to send them 
 
 * **Screen time**. You may have a setting enabled in this menu that is forcing Spike to quit, be it during the night or the day. This menu can be found under "screen time" (I think it's called that, my phone isn't in English, sorry... it's the option underneath "Do not disturb", the purple icon with the hourglass).
 
-* **Background syncing**. Under `general > background sync`, you can make sure that Spike is enabled. Again, this may be labeled differently on a phone in English... It's the 8th option on the screen.
+* **Background app refresh**. Under `general > background sync`, you can make sure that Spike is enabled. Again, this may be labeled differently on a phone in English... It's the 8th option on the screen.
 
 ### Spike is updating, but Loop isn't
 More often than not, the issue lies in Apple Health. Your settings *must* be :
