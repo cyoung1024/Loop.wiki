@@ -1,7 +1,7 @@
 # Loop not getting Spike data ? Try some of these fixes.
 >
 > Note that you will not get Spike readings as expected when using a simulator pump in Loop. In order for Loop to pull Spike data in the expected manner, a physical pump needs to be paired with the Loop app.
-> If you're still waiting for your RileyLink to arrive and have Spike paired with Health at the moment in order to get some data into Loop, remember to ***diable Health capabilities in Spike*** when connecting your pump to Loop for the first time.
+> If you're still waiting for your RileyLink to arrive and have Spike paired with Health at the moment in order to get some data into Loop, remember to ***disable Health capabilities in Spike*** when connecting your pump to Loop for the first time.
 >
 ### Make sure that Spike is active in the background
 The app must be open and active in order to get readings, and thus to send them to Loop as well. If you're having connectivity issues *within Spike*, try :
@@ -19,7 +19,7 @@ More often than not, the issue lies in Apple Health. Your settings *must* be :
 
 * Loop : has full monopoly on reading and writing *all data*
 
-* Spike : has *zero* abilities to read or write. You can also fully disable Spike's access to Health by going into its settings > share, and disabling Health Kit
+* Spike : has *zero* abilities to read or write. You can also fully disable Spike's access to Health by going into its `settings > share`, and disabling Health Kit
 
 See the [LoopDocs section on Health permissions](https://loopkit.github.io/loopdocs/build/health/) for more.
 
@@ -32,12 +32,12 @@ If your Health settings are correct, try :
 * A simple restart. Close both Spike and Loop from the app switcher, turn the phone off and back on again, then reopen Spike and Loop in that order.
 
 ### Delayed CGM data, but green loop
-The way the Spike client works is that if a reading is from less than a minute ago when Loop updates, it will not take this reading into account. So, for example, if Spike updates right when Loop says it's at 4 minutes, the reading won't be taken into account. You can get yourself in a spot where Loop will then continually act upon 9 minute old data.
+The way the Spike client works is that if a reading is from less than 30 seconds ago when Loop updates, it will not take this reading into account. So, for example, if Spike updates when Loop says it's at 4 minutes, the reading sometimes may not be taken into account. You can get yourself in a spot where Loop will then continually act upon 9 minute old data.
 
 For Libre users, click "on demand" in Spike to get a new reading while Loop is at 3 minutes.
 
 ### Still not working ?
-You can try a soft reset of the phone, or even delete Loop completely off of the phone and load it back on. Before you do that though, double check that your Loop app is displaying the correct version of Loop : it should be the original Loop version name plus `-spike` on the end. With all these new releases coming out, it's not unheard of that people mix up the folders or projects in Xcode and accidentally deploy the wrong version.
+You can try a soft reset of the phone, or even delete Loop completely off of the phone and load it back on if you're in a tight spot and absolutely nothing is working, as a last ditch effort. Before you do that though, double check that your Loop app is displaying the correct version of Loop : it should be the original Loop version name plus `-spike` on the end. With all these new releases coming out, it's not unheard of that people mix up the folders or projects in Xcode and accidentally deploy the wrong version.
 
 Also, if you'd been previously using a different source - such as Dexcom Share - when you load a new version, Loop keeps all your old settings. This includes whichever CGM source you were using. You'll have to delete that CGM source in order to get Spike to show up as a CGM option.
 
