@@ -13,8 +13,8 @@ Loop master 1.9.5 with Spike client integrated and a fix for the Medtronic x15 m
 ### Omnipod-spike
 Loop dev 1.10.0 with Spike client integrated
 
-### Jojo-spike
-Katie DiSimone's Loop Jojo branch with Spike client integrated, as well as the Medtronic x15 fix. Please read more [about the Jojo branch here](https://github.com/Kdisimone/Loop/wiki?fbclid=IwAR3YXXm635cCFm70PYuP5tbfW24WqUhTuviX3bqxacOS9l4Q6C85PPDQ0pc) before proceeding with this version.
+### Dev-spike
+Loop's dev branch with Spike client integrated
 
 ## A Note About Spike
 Yes, for the 18 millionth time I am reminding you to ***read the Spike calibration notice before proceeding with any of these downloads***. This document should be reviewed regularly, and religiously. You should be able to cite it in your sleep. Say it with me, folks : level, stable, and in range.
